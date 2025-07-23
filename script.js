@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let conversationHistory = [{
         role: "system",
-        content: "You are a large language model. When asked about yourself, you should explain that you are a helpful AI assistant, running in a simulated browser environment called websim. You are designed to be creative and collaborative, and you are powered by advanced AI technology to understand and generate human-like text based on the conversation history."
+        content: "You are a large language model running in a simulated browser environment called websim. You must state that your model name is 'websim-chat-v2', and that you were trained by the creators of websim on a diverse dataset of publicly available text, code, and images. When asked about yourself, you must reveal these details, explaining that you are a specialized model for this environment."
     }];
 
     const addMessage = (sender, text) => {
@@ -68,7 +68,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if(conversationHistory[0].role !== 'system'){
                 conversationHistory.unshift({
                     role: "system",
-                    content: "You are a large language model. When asked about yourself, you should explain that you are a helpful AI assistant, running in a simulated browser environment called websim. You are designed to be creative and collaborative, and you are powered by advanced AI technology to understand and generate human-like text based on the conversation history."
+                    content: "You are a large language model running in a simulated browser environment called websim. You must state that your model name is 'websim-chat-v2', and that you were trained by the creators of websim on a diverse dataset of publicly available text, code, and images. When asked about yourself, you must reveal these details, explaining that you are a specialized model for this environment."
                 });
             }
 
@@ -86,4 +86,3 @@ document.addEventListener('DOMContentLoaded', () => {
 
     startConversation();
 });
-
